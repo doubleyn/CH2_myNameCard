@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>윤수영의 자기소개</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+
+  <body>
+    <div class="intro">
+      <img class="profile-image" src="./images/me.png" alt="윤수영의 프로필 사진" />
+      <header>
+        <h1>윤수영 (Sooyoung Yoon)</h1>
+        <p>프론트엔드에서 백엔드로 <mark>영역을 넓히는</mark> 개발자</p>
+
+        <nav>
+          <a href="#profile">기본 정보</a> | <a href="#about">소개</a> |
+          <a href="#interests">관심사</a> | <a href="#hobbies">취미</a> |
+          <a href="#pet">반려동물</a> | <a href="#contact">연락처</a> |
+          <a href="#guestbook">한마디</a>
+        </nav>
+      </header>
+    </div>
+
+    <hr />
+
+    <main>
+      <!-- 기본 정보 -->
+      <section id="profile">
+        <h2 id="profile-heading">기본 정보</h2>
+
+        <table aria-labelledby="profile-heading">
+          <tbody>
+            <tr>
+              <th scope="row">이름</th>
+              <td>윤수영</td>
+            </tr>
+            <tr>
+              <th scope="row">생일</th>
+              <td><time datetime="1994-12-22">1994년 12월 22일</time></td>
+            </tr>
+            <tr>
+              <th scope="row">MBTI</th>
+              <td>ISFP</td>
+            </tr>
+            <tr>
+              <th scope="row">지역</th>
+              <td>경기도 구리시 (고향은 대구)</td>
+            </tr>
+            <tr>
+              <th scope="row">목표</th>
+              <td>백엔드 AX 개발자로 취업하기</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <hr />
+
+      <!-- 자기소개 -->
+      <section id="about">
+        <h2>자기소개</h2>
+
+        <p>
+          안녕하세요! 새로운 것을 배우는 걸 좋아하는
+          <strong>윤수영</strong>입니다.<br />3년 동안
+          <em>프론트엔드 개발자</em>로 화면을 만들어 왔는데, 데이터가 어떻게
+          저장되고 전달되는지 궁금해져서 <em>백엔드 개발자</em>로 전환하기 위해
+          이 과정에 오게 되었습니다.
+        </p>
+
+        <p>
+          프론트엔드 경험을 살려 사용하는 사람의 입장을 이해하는 백엔드 개발자가
+          되겠습니다. 잘 부탁드립니다!
+        </p>
+      </section>
+
+      <hr />
+
+      <!-- 관심사 -->
+      <section id="interests">
+        <h2>관심사</h2>
+
+        <ul>
+          <li>REST API와 데이터베이스 설계</li>
+          <li>생성형 AI와 AX(AI 전환) 서비스</li>
+          <li>웹 성능 최적화</li>
+          <li>개발자 컨퍼런스 영상 챙겨보기</li>
+        </ul>
+      </section>
+
+      <hr />
+
+      <!-- 취미 -->
+      <section id="hobbies">
+        <h2>취미</h2>
+
+        <article>
+          <h3>멍때리기</h3>
+          <p>I는 혼자서 충전할 시간이 필요합니다.</p>
+        </article>
+
+        <article>
+          <h3>서바이벌 예능보기</h3>
+          <p>똑똑한 사람들의 두뇌 차력쇼를 구경하는 것을 즐깁니다.</p>
+        </article>
+      </section>
+
+      <hr />
+
+      <!-- 반려동물 -->
+      <section id="pet">
+        <h2>반려동물</h2>
+
+        <figure>
+          <img src="./images/cat.jpg" width="400" alt="노란 털의 고양이 치즈" />
+          <figcaption>
+            우리 집 공주님, 고양이 <strong>슈</strong> (3살)
+          </figcaption>
+        </figure>
+
+        <p>취미: 툭하면 골골송 부르기, 마음에 드는 잠자리에서 꾹꾹이하기</p>
+      </section>
+
+      <hr />
+
+      <!-- 연락처 -->
+      <section id="contact">
+        <h2>연락처</h2>
+
+        <address>
+          이메일:
+          <a href="mailto:doubleyn22@gmail.com">doubleyn22@gmail.com</a>
+          <br />
+          GitHub:
+          <a
+            href="https://github.com/doubleyn"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            github.com/doubleyn
+          </a>
+        </address>
+      </section>
+
+      <hr />
+
+      <!-- 방명록 -->
+      <section id="guestbook">
+        <h2>동기에게 한마디</h2>
+
+        <form>
+          <fieldset>
+            <legend>방명록 남기기</legend>
+
+            <p>
+              <label for="nickname">닉네임</label>
+              <br />
+              <input
+                type="text"
+                id="nickname"
+                name="nickname"
+                placeholder="예: 코딩새싹"
+                required
+              />
+            </p>
+
+            <p>
+              <label for="impression">내 첫인상은?</label>
+              <br />
+              <select id="impression" name="impression">
+                <option value="">선택하세요</option>
+                <option value="kind">친절해 보여요</option>
+                <option value="passionate">열정적이에요</option>
+                <option value="calm">차분해 보여요</option>
+                <option value="friendly">친해지고 싶어요</option>
+              </select>
+            </p>
+
+            <p>
+              <label for="message">응원 메시지</label>
+              <br />
+              <textarea
+                id="message"
+                name="message"
+                rows="3"
+                cols="40"
+                placeholder="함께 열심히 해봐요!"
+              ></textarea>
+            </p>
+
+            <p>
+              <input type="checkbox" id="study" name="study" />
+              <label for="study">같이 스터디 하고 싶어요</label>
+            </p>
+
+            <button type="submit">남기기</button>
+            <button type="reset">지우기</button>
+          </fieldset>
+        </form>
+      </section>
+    </main>
+
+    <hr />
+
+    <footer>
+      <p>
+        <small>
+          &copy; 2026 윤수영. 작성일:
+          <time datetime="2026-11-30">2026-11-30</time>
+        </small>
+      </p>
+    </footer>
+  </body>
+</html>

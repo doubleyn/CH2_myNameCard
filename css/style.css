@@ -1,0 +1,241 @@
+/* 기본 글꼴과 페이지 배경 */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 40px 20px;
+  background-color: #BACEDF;
+  color: #293e50;
+  font-family: "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+  line-height: 1.7;
+}
+
+.intro, main, footer {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.intro {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+header {
+  flex: 1;
+  min-width: 0;
+  padding: 36px;
+  border-radius: 20px;
+  background-color: #f7fbff;
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+  font-size: 30px;
+}
+
+h2 {
+  margin: 0 0 20px;
+  font-size: 22px;
+  color: #345c7c;
+}
+
+h3 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+mark {
+  padding: 2px 5px;
+  border-radius: 4px;
+  background-color: #deebf5;
+  color: inherit;
+}
+
+a {
+  color: #285e89;
+  overflow-wrap: anywhere;
+}
+
+nav {
+  margin-top: 24px;
+  line-height: 2.4;
+}
+
+nav a {
+  display: inline-block;
+  margin: 0 5px;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* 각 소개 영역을 카드로 배치 */
+section {
+  margin-top: 24px;
+  padding: 32px;
+  border: 1px solid #d8e4ed;
+  border-radius: 16px;
+  background-color: #fff;
+  box-shadow: 0 4px 12px #aabfd0;
+}
+
+hr {
+  display: none;
+}
+
+figure {
+  margin: 0 0 24px;
+  text-align: center;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 12px;
+}
+
+.profile-image {
+  width: 180px;
+  flex-shrink: 0;
+  margin: 0;
+  border-radius: 0;
+}
+
+figcaption, caption {
+  padding: 10px 0;
+  color: #526b80;
+  font-size: 14px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #e0e8ef;
+  text-align: left;
+}
+
+th {
+  width: 90px;
+  background-color: #f2f7fb;
+}
+
+ul {
+  margin: 0;
+  padding-left: 24px;
+}
+
+li {
+  margin: 10px 0;
+}
+
+article {
+  margin-top: 16px;
+  padding: 20px;
+  border-radius: 10px;
+  background-color: #f2f7fb;
+}
+
+article p {
+  margin: 0;
+}
+
+address {
+  font-style: normal;
+}
+
+/* 입력 요소도 화면 너비 안에 맞추기 */
+fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 20px;
+  border: 1px solid #c5d5e2;
+  border-radius: 10px;
+}
+
+legend, label {
+  font-weight: bold;
+}
+
+input[type="text"], select, textarea {
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px;
+  border: 1px solid #b7c9d8;
+  border-radius: 6px;
+  background-color: #fff;
+  color: inherit;
+  font: inherit;
+}
+
+textarea {
+  resize: vertical;
+}
+
+button {
+  margin: 4px 8px 0 0;
+  padding: 10px 22px;
+  border: 1px solid #345c7c;
+  border-radius: 6px;
+  background-color: #345c7c;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+button[type="reset"] {
+  background-color: #fff;
+  color: #345c7c;
+}
+
+button:hover {
+  background-color: #e5eff7;
+  color: #293e50;
+}
+
+footer {
+  padding-top: 20px;
+  text-align: center;
+}
+
+/* 작은 화면에서는 여백과 제목 크기를 줄이기 */
+@media (max-width: 600px) {
+  .intro {
+    flex-direction: column;
+  }
+
+  header {
+    width: 100%;
+  }
+
+  body {
+    padding: 20px 12px;
+  }
+
+  header, section {
+    padding: 24px 18px;
+  }
+
+  h1 {
+    font-size: 25px;
+  }
+
+  th, td {
+    padding: 10px 8px;
+  }
+
+  fieldset {
+    padding: 14px;
+  }
+}
