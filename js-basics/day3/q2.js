@@ -2,9 +2,9 @@
 const PRICE = 4500;
 let qty = 0;
 
-/*
-수량 버튼 (click 이벤트)
-*/
+/**
+ * 수량 버튼 (click 이벤트)
+ */
 // 2. 화면의 수량(#qty)과 합계(#total)를 바꾸는 render() 함수를 만드세요. 합계는 toLocaleString("ko-KR")로 쉼표를 넣어 9,000원처럼 표시합니다.
 const render = () => {
   document.querySelector("#qty").textContent = qty;
@@ -29,9 +29,9 @@ document.querySelector("#minus").addEventListener("click", (e) => {
   log(e);
 });
 
-/*
-요청사항 글자 수 (input 이벤트)
-*/
+/**
+ * 요청사항 글자 수 (input 이벤트)
+ */
 // 5. 요청사항을 입력할 때마다 #req-len에 현재 글자 수/30을 표시하세요.
 document.querySelector("#request").addEventListener("input", (e) => {
   const currentLength = event.target.value.length;
